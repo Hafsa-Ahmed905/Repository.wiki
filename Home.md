@@ -1,6 +1,7 @@
 Welcome to the Repository wiki!
 
 **Technical Information**
+
 **API & Dashboard:**
 
 Provides a real-time API and App Dashboard for managing SQL database content.
@@ -33,6 +34,7 @@ Features like auto-scaling and a global CDN.
 Quick provisioning (~90 seconds) in a chosen region.
 
 **General Characteristics**
+
 **Open Source Philosophy:**
 
 No artificial limitations, vendor lock-in, or hidden paywalls.
